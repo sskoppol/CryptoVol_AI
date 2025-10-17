@@ -1,0 +1,3 @@
+2025-10-17 11:54:51 | INFO     | __main__:test_logging:161 | Test log message
+2025-10-17 11:54:51 | WARNING  | __main__:test_logging:162 | Test warning message
+2025-10-17 11:54:51 | ERROR    | __main__:test_logging:163 | Test error message
