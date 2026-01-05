@@ -5,7 +5,7 @@ A comprehensive machine learning system for predicting cryptocurrency volatility
 ## Architecture
 
 ```
-├── data_collection/     # Real-time data fetching modules
+├── data_collection/    # Real-time data fetching modules
 ├── models/             # PyTorch ML models and architectures
 ├── training/           # Model training pipelines and scripts
 ├── api/                # FastAPI backend and endpoints
